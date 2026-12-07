@@ -3,9 +3,10 @@
 <h3 align="center">React Native Developer · 4+ years · Apps live on Google Play & the App Store</h3>
 
 <p align="center">
+  <a href="https://ubiquitous-nasturtium-799a7a.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-8EA6FF?style=for-the-badge&logo=netlify&logoColor=0A1222" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/reham-gamal-571aba20b/"><img src="https://img.shields.io/badge/LinkedIn-Reham%20Gamal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:eng.rehamnasr1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.behance.net/rehamnasr1"><img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+  <a href="https://www.behance.net/rehamnasr1"><img src="https://img.shields.io/badge/Behance-Designs-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
   <a href="https://drive.google.com/file/d/1wM6eZ35715HAEb1oNyELkxhtq20oeYuS/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-Download-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
 </p>
 
@@ -74,7 +75,7 @@ A selection of production apps I worked on at Camp Coding and Login HR System:
 ## 🤝 Let's work together
 
 I'm open to **React Native** roles and freelance projects.
-Reach me on [LinkedIn](https://www.linkedin.com/in/reham-gamal-571aba20b/) or at **eng.rehamnasr1@gmail.com**.
+See my work at [my portfolio](https://ubiquitous-nasturtium-799a7a.netlify.app), or reach me on [LinkedIn](https://www.linkedin.com/in/reham-gamal-571aba20b/) or at **eng.rehamnasr1@gmail.com**.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RehamNasr&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
