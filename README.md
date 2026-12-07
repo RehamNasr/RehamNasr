@@ -3,7 +3,7 @@
 <h3 align="center">React Native Developer · 4+ years · Apps live on Google Play & the App Store</h3>
 
 <p align="center">
-  <a href="https://eng-reham-gamal-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-8EA6FF?style=for-the-badge&logo=netlify&logoColor=0A1222" alt="Portfolio"/></a>
+  <a href="https://eng-reham-gamal-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-8EA6FF?style=for-the-badge&logo=netlify&logoColor=0A1222" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/reham-gamal-571aba20b/"><img src="https://img.shields.io/badge/LinkedIn-Reham%20Gamal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:eng.rehamnasr1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.behance.net/rehamnasr1"><img src="https://img.shields.io/badge/Behance-Designs-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
@@ -20,7 +20,8 @@ I build scalable, high-performance mobile apps with **React Native (CLI & Expo)*
 - 🎨 Strong eye for **UI/UX**: I design in **Figma** and implement pixel-accurate screens
 - 🔌 Experience with **GMS / HMS** integrations (Google & Huawei services)
 - 🧠 State management with **Redux Toolkit**, typed end-to-end with **TypeScript**
-- 🏢 Currently: **Mobile Application Developer at Camp Coding** (Tanta, Egypt)
+- 🏢 Previously: **Mobile Application Developer at Camp Coding** (Tanta, Egypt)
+- 🔎 **Open to new React Native opportunities**
 - 🎓 B.Sc. Computer Science, Tanta University (GPA 3.6)
 - 🌱 Currently learning: **ASP.NET** (backend)
 
@@ -63,7 +64,7 @@ A selection of production apps I worked on at Camp Coding and Login HR System:
 
 ## 💼 Experience
 
-- **Mobile Application Developer, Camp Coding** — Tanta · 2026 – Present
+- **Mobile Application Developer, Camp Coding** — Tanta · February 2026 – September 2026
 - **Mobile Application Developer, Login HR System** — Tanta · 2025
 - **Mobile Application Developer (Remote)** — 2024 – Present
 - **Instructor, Ministry of Communications (Ashbal Misr)** — 2023
@@ -75,7 +76,7 @@ A selection of production apps I worked on at Camp Coding and Login HR System:
 ## 🤝 Let's work together
 
 I'm open to **React Native** roles and freelance projects.
-See my work at [my portfolio](https://ubiquitous-nasturtium-799a7a.netlify.app), or reach me on [LinkedIn](https://www.linkedin.com/in/reham-gamal-571aba20b/) or at **eng.rehamnasr1@gmail.com**.
+See my work at [my portfolio](https://eng-reham-gamal-portfolio.netlify.app), or reach me on [LinkedIn](https://www.linkedin.com/in/reham-gamal-571aba20b/) or at **eng.rehamnasr1@gmail.com**.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RehamNasr&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
